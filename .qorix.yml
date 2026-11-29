@@ -1,0 +1,10 @@
+# QORIX target-repo config (see QORIX plan.md §9, agent-runner AR-P0-23).
+# The runner executes these commands; pass/fail comes from their exit codes (D5).
+install: pnpm install --frozen-lockfile
+lint: pnpm lint
+test: pnpm test
+build: pnpm build
+# Extra network domains for the Sandbox allowlist, beyond the base list. None needed.
+extra_domains: []
+# Test repo, no company code: free-tier providers allowed (plan.md §4.3).
+confidential: false
